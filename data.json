@@ -1,0 +1,26 @@
+[
+  {
+    "amount": 100.0,
+    "category": "doprava",
+    "description": "služební cesta vlakem",
+    "date": "2026-05-03"
+  },
+  {
+    "amount": -50.0,
+    "category": "doprava",
+    "description": "MHD",
+    "date": "2026-05-13"
+  },
+  {
+    "amount": 10000.0,
+    "category": "ostatní",
+    "description": "Výplata",
+    "date": "2026-05-13"
+  },
+  {
+    "amount": -1500.0,
+    "category": "dopravu",
+    "description": "Nákup PHM",
+    "date": "2026-05-13"
+  }
+]
